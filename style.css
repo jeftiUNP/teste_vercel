@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+    font-family: "Sancreek";
+    color:"red";
+    background-color: #B6CEB4;
+}
+
+.container {
+    display: flex;
+    
+    img{
+        width: 50%;
+        height: 90px;
+        border-radius: 10px 40px 30px 50px;
+        box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+        
+    }
+}
+
+.text{
+    background-color: rgba(0, 0, 0, 0);
+    color: black;
+    position: fixed;
+    padding-left: 40px;
+    top: 10px;
+    left: 0px;
+}
+
+.container:hover{
+    cursor: pointer;
+    .text{
+        color:#eeeeee;
+    }
+
+    img{
+        box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+    }
+}
